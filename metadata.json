@@ -1,0 +1,6 @@
+{
+  "name": "DoseTimer",
+  "description": "Simple offline medicine and eye-drop reminder with one-time next-dose alarms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
